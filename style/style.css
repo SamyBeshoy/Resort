@@ -1,0 +1,166 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: sans-serif;
+  animation: animationForBody 0.75s;
+}
+
+::selection {
+  color: white;
+  background: #444444;
+}
+
+@keyframes animationForBody {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0px);
+  }
+}
+
+/* Landing */
+.landing {
+  height: 100vh;
+  background-position: left;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-clip: border-box;
+  padding: 0 70px 0 70px;
+  color: white;
+  animation-name: changeBackground;
+  animation-duration: 22s;
+  animation-delay: 0;
+  animation-timing-function: ease;
+  animation-iteration-count: infinite;
+}
+
+/* Header */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 20px;
+  div:nth-child(1) {
+    display: flex;
+    gap: 20px;
+    a {
+      color: white;
+      text-decoration: none;
+    }
+  }
+  div:nth-child(3) {
+    display: flex;
+    gap: 15px;
+    i {
+      cursor: pointer;
+      color: #A8A7A0;
+      transition: 0.5s;
+    }
+  }
+  div:nth-child(4) {
+    display: none;
+  }
+}
+
+.menu {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 0;
+  overflow: hidden;
+  transition: 0.5s;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  z-index: 9999;
+  background-color: black;
+  flex-direction: column;
+  gap: 20px;
+  color: white;
+  .close {
+    position: absolute;
+    top: 30px;
+    right: 30px;
+    display: block;
+    i {
+      color: white;
+      cursor: pointer;
+    }
+  }
+  .menu-links {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-self: center;
+      text-align: center;
+      gap: 20px;
+    a {
+      &:hover {
+        color: white;
+      }
+      font-size: 1.25em;
+      color: #818181;
+      transition: 0.3s;
+      text-decoration: none;
+    }
+  }
+}
+
+
+.MainText {
+  height: calc(100vh - 116px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 20px;
+  text-align: center;
+  div:nth-child(1) {
+    font-size: 4em;
+    letter-spacing: 3px;
+  }
+  div:nth-child(2) {
+    font-size: 1.25em;
+  }
+}
+
+
+/* Animation for landing section*/
+@keyframes changeBackground {
+  0%, 40% {
+    background-image: url("../imgs/banner.png");
+  }
+  45%, 85% {
+    background-image: url("../imgs/banner2.png");
+  }
+  90%, 100% {
+    background-image: url("../imgs/banner.png");
+  }
+}
+
+@media (max-width: 777px) {
+  header div:nth-child(4) {
+    display: block;
+    font-size: 1.5625em;
+    cursor: pointer;
+  }
+  header div:nth-child(1) {
+    display: none;
+  }
+  header div:nth-child(3) {
+    display: none;
+  }
+}
+/* Landing */

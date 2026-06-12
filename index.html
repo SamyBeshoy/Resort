@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Montana Resort</title>
+    <!-- Main CSS file -->
+    <link rel="stylesheet" href="style/style.css">
+    <!-- Font Awesome Library -->
+    <link rel="stylesheet" href="style/all.min.css">
+    <!--  -->
+    <link rel="icon" href="imgs/icon.icon">
+</head>
+<body>
+    <section class="landing">
+        <header>
+            <div>
+                <a href="index.html">Home</a>
+                <a href="index.html">About</a>
+                <a href="index.html">Romes</a>
+                <a href="index.html">Blog</a>
+                <a href="index.html">Contact</a>
+            </div>
+            <div>
+                <a href="index.html"><img src="imgs/icon.icon" alt="Logo"></a>
+            </div>
+            <div>
+                <i class="fa-brands fa-facebook"></i>
+                <i class="fa-brands fa-x-twitter"></i>
+                <i class="fa-brands fa-instagram"></i>
+            </div>
+            <div>
+                <i class="fa-solid fa-bars" onclick="openNav()"></i>
+            </div>
+            <div class="menu" id="menu">
+                <div class="close" onclick="closeNav()">
+                    <i class="fa-solid fa-x"></i>
+                </div>
+                <div class="menu-links">
+                    <a href="index.html">Home</a>
+                    <a href="index.html">About</a>
+                    <a href="index.html">Romes</a>
+                    <a href="index.html">Blog</a>
+                    <a href="index.html">Contact</a>
+                </div>
+            </div>
+        </header>
+        <div class="MainText">
+            <div>Montana Resort</div>
+            <div>Unlock to enjoy the view of Martine</div>
+        </div>
+    </section>
+    <script>
+        let nav = document.getElementById("menu");
+        function openNav() {
+            nav.style.width = "100%"
+        }
+        function closeNav() {
+            nav.style.width = "0%"
+        }
+    </script>
+</body>
+</html>
